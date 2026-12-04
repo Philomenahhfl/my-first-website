@@ -1,18 +1,26 @@
-// My first JavaScript variables
+// JavaScript arithmetic operators
 
-let myName = "Philomena";
-let myAge = 30;
-let myCountry = "Kenya";
-let favouriteFood = "Chicken";
-let learningToCode = true;
+let numberOne = 20;
+let numberTwo = 10;
 
-console.log(myName);
-console.log(myAge);
-console.log(myCountry);
-console.log(favouriteFood);
-console.log(learningToCode);
+console.log(numberOne + numberTwo);
+console.log(numberOne - numberTwo);
+console.log(numberOne * numberTwo);
+console.log(numberOne / numberTwo);
+console.log(numberOne % numberTwo);
 
-console.log(typeof myName);
-console.log(typeof myAge);
-console.log(typeof myCountry);
-console.log(typeof learningToCode);
+let age = 30;
+
+console.log(age > 18);
+console.log(age < 18);
+console.log(age === 30);
+console.log(age !== 25);
+
+let bread = 100;
+let milk = 80;
+let eggs = 450;
+
+let total = bread + milk + eggs;
+
+console.log("Your total shopping bill is:");
+console.log(total);
