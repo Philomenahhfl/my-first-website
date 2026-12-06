@@ -1,58 +1,38 @@
-// JavaScript arithmetic operators
+// My first JavaScript function
 
-let numberOne = 20;
-let numberTwo = 10;
-
-console.log(numberOne + numberTwo);
-console.log(numberOne - numberTwo);
-console.log(numberOne * numberTwo);
-console.log(numberOne / numberTwo);
-console.log(numberOne % numberTwo);
-
-let age = 25;
-
-console.log(age > 18);
-console.log(age < 18);
-console.log(age === 30);
-console.log(age !== 25);
-
-let bread = 100;
-let milk = 80;
-let eggs = 450;
-
-let total = bread + milk + eggs;
-
-console.log("Your total shopping bill is:");
-console.log(total);
-
-// JavaScript IF statement
-
-if (age >= 18) {
-    console.log("You are an adult.");
-} else {
-    console.log("You are under 18.");
+function greetUser() {
+    console.log("Welcome to my website!");
 }
 
-let marks = 75;
+// Calling the function
+greetUser();
 
-if (marks >= 80) {
-    console.log("Grade A - Excellent!");
-} else if (marks >= 70) {
-    console.log("Grade B - Very good!");
-} else if (marks >= 60) {
-    console.log("Grade C - Good!");
-} else if (marks >= 50) {
-    console.log("Grade D - Pass!");
-} else {
-    console.log("Fail - Keep practising!");
+function greetCustomer(name) {
+    console.log("Welcome, " + name + "!");
 }
 
-let shoppingAmount = 2000;
+greetCustomer("Philomena");
+greetCustomer("Mary");
+greetCustomer("John");
 
-if (shoppingAmount >= 5000) {
-    console.log("You get a 20% discount!");
-} else if (shoppingAmount >= 3000) {
-    console.log("You get a 10% discount!");
-} else {
-    console.log("No discount available.");
+function calculateTotal(price, quantity) {
+    return price * quantity;
 }
+
+let shoppingTotal = calculateTotal(100, 3);
+
+console.log(shoppingTotal);
+
+function calculateShoppingBill(price, quantity) {
+    let total = price * quantity;
+
+    return total;
+}
+
+let breadBill = calculateShoppingBill(100, 2);
+let milkBill = calculateShoppingBill(80, 3);
+let eggsBill = calculateShoppingBill(450, 1);
+
+console.log("Bread total: " + breadBill);
+console.log("Milk total: " + milkBill);
+console.log("Eggs total: " + eggsBill);
