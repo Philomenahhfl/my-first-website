@@ -1,38 +1,50 @@
-// My first JavaScript function
+// My first JavaScript array
 
-function greetUser() {
-    console.log("Welcome to my website!");
-}
+let fruits = ["Mango", "Banana", "Orange", "Apple"];
 
-// Calling the function
-greetUser();
+console.log(fruits);
 
-function greetCustomer(name) {
-    console.log("Welcome, " + name + "!");
-}
+console.log(fruits[0]);
+console.log(fruits[1]);
+console.log(fruits[2]);
+console.log(fruits[3]);
 
-greetCustomer("Philomena");
-greetCustomer("Mary");
-greetCustomer("John");
+console.log(fruits.length);
 
-function calculateTotal(price, quantity) {
-    return price * quantity;
-}
+fruits.push("Pineapple");
 
-let shoppingTotal = calculateTotal(100, 3);
+console.log(fruits);
 
-console.log(shoppingTotal);
+fruits.pop();
 
-function calculateShoppingBill(price, quantity) {
-    let total = price * quantity;
+console.log(fruits);
 
-    return total;
-}
+fruits[0] = "Watermelon";
 
-let breadBill = calculateShoppingBill(100, 2);
-let milkBill = calculateShoppingBill(80, 3);
-let eggsBill = calculateShoppingBill(450, 1);
+console.log(fruits);
 
-console.log("Bread total: " + breadBill);
-console.log("Milk total: " + milkBill);
-console.log("Eggs total: " + eggsBill);
+let shoppingList = [
+    "Bread",
+    "Milk",
+    "Eggs",
+    "Rice",
+    "Sugar"
+];
+
+console.log(shoppingList);
+
+// Display the third product
+console.log(shoppingList[3]);
+
+// Add another product
+shoppingList.push("Tea");
+console.log(shoppingList);
+
+
+// Remove the last product
+shoppingList.pop();
+console.log(shoppingList);
+
+// Display the number of products
+console.log(shoppingList.length);
+
