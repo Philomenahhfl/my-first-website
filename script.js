@@ -1,27 +1,12 @@
-// My first JavaScript array
+// My first JavaScript loop
 
-let fruits = ["Mango", "Banana", "Orange", "Apple"];
+for (let i = 1; i <= 5; i++) {
+    console.log("Hello, welcome!");
+}
 
-console.log(fruits);
-
-console.log(fruits[0]);
-console.log(fruits[1]);
-console.log(fruits[2]);
-console.log(fruits[3]);
-
-console.log(fruits.length);
-
-fruits.push("Pineapple");
-
-console.log(fruits);
-
-fruits.pop();
-
-console.log(fruits);
-
-fruits[0] = "Watermelon";
-
-console.log(fruits);
+for (let i = 1; i <= 10; i++) {
+    console.log(i);
+}
 
 let shoppingList = [
     "Bread",
@@ -31,20 +16,54 @@ let shoppingList = [
     "Sugar"
 ];
 
-console.log(shoppingList);
+for (let i = 0; i < shoppingList.length; i++) {
+    console.log(shoppingList[i]);
+}
 
-// Display the third product
-console.log(shoppingList[3]);
+let number = 1;
 
-// Add another product
-shoppingList.push("Tea");
-console.log(shoppingList);
+while (number <= 5) {
+    console.log(number);
 
+    number++;
+}
 
-// Remove the last product
-shoppingList.pop();
-console.log(shoppingList);
+let products = [
+    "Laptop",
+    "Mobile Phone",
+    "Headphones",
+    "Keyboard",
+    "Mouse"
+];
 
-// Display the number of products
-console.log(shoppingList.length);
+for (let i = 0; i < products.length; i++) {
+    console.log(products[i]);
+}
 
+for (let i = 1; i <= 20; i++) {
+    console.log(i);
+}
+
+let productsList= [
+    "Laptop",
+    "Mobile Phone",
+    "Headphones",
+    "Keyboard",
+    "Mouse"
+];
+
+for (let i = 0; i < 3; i++) {
+  console.log(productsList[i]);
+}
+
+let productList = [
+  "Detective Novel",
+  "Romance Book",
+  "Audiobook Subscription",
+  "Reading Lamp",
+  "Bookmark"
+];
+
+for (let i = 0; i < 3; i++) {
+  console.log(productList[i]);
+}
