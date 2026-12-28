@@ -1,69 +1,34 @@
-// My first JavaScript loop
+let person = {
+    name: "Philomena",
+    age: 30,
+    country: "Kenya",
+    occupation: "Web Developer"
+};
 
-for (let i = 1; i <= 5; i++) {
-    console.log("Hello, welcome!");
-}
+console.log(person);
 
-for (let i = 1; i <= 10; i++) {
-    console.log(i);
-}
+console.log(person.name);
+console.log(person.age= 31);
+console.log(person.country);
+console.log(person.occupation = "Senior Web Developer");
 
-let shoppingList = [
-    "Bread",
-    "Milk",
-    "Eggs",
-    "Rice",
-    "Sugar"
-];
+person.email = "philomena@example.com";
+console.log(person.email);
 
-for (let i = 0; i < shoppingList.length; i++) {
-    console.log(shoppingList[i]);
-}
+let product = {
+    name: "Laptop",
+    price: 75000,
+    brand: "HP",
+    inStock: true
+};
 
-let number = 1;
+console.log(product.name = "Smartphone");
+console.log(product.price = 45000);
+console.log(product.brand);
+console.log(product.inStock);
 
-while (number <= 5) {
-    console.log(number);
+product.color = "Black";
+console.log(product.color);
 
-    number++;
-}
-
-let products = [
-    "Laptop",
-    "Mobile Phone",
-    "Headphones",
-    "Keyboard",
-    "Mouse"
-];
-
-for (let i = 0; i < products.length; i++) {
-    console.log(products[i]);
-}
-
-for (let i = 1; i <= 20; i++) {
-    console.log(i);
-}
-
-let productsList= [
-    "Laptop",
-    "Mobile Phone",
-    "Headphones",
-    "Keyboard",
-    "Mouse"
-];
-
-for (let i = 0; i < 3; i++) {
-  console.log(productsList[i]);
-}
-
-let productList = [
-  "Detective Novel",
-  "Romance Book",
-  "Audiobook Subscription",
-  "Reading Lamp",
-  "Bookmark"
-];
-
-for (let i = 0; i < 3; i++) {
-  console.log(productList[i]);
-}
+product.warranty = "one year";
+console.log(product.warranty);
